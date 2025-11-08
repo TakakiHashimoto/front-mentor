@@ -1,0 +1,21 @@
+.qty-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background-color: rgb(199, 199, 199);
+    border-radius: 10px;
+    width: 50%;
+    height: 2.5rem;
+    justify-content: space-around;
+}
+
+.qty-container .btn {
+    color: rgb(255, 77, 0);
+    background: none;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    height: 100%;
+}

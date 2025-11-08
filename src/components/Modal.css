@@ -1,0 +1,71 @@
+.modal-wrapper {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    inset: 0; 
+    background: rgba(0,0,0,0.75);
+}
+
+.modal-box {
+    padding: 20px;
+    border-radius: 20px;
+    position: relative;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 90%;
+}
+
+
+.thum {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 5px;
+}
+
+button {
+    background: none;
+}
+
+.close-btn {
+    font-size: 1.8rem;
+    color: white;
+    position: relative;
+    left: 20%;
+}
+
+.close-btn:hover{
+    color: orange;
+}
+
+.modal-box div{
+    display: flex;
+    align-items: center;
+}
+
+.move-btn {
+    position: relative;
+    background-color: white;
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 50%;
+    color: orange;
+    padding: 8px;
+}
+
+.to-left {
+    left: 30%;
+}
+
+.to-right {
+    right: 30%;
+}
+
+.modal-thumbs {
+    display: flex;
+    gap: 3px;
+}

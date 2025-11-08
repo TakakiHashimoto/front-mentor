@@ -1,0 +1,87 @@
+.cart-container {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 80%;
+    top: 10%;
+    background-color: white;
+
+    width: 15rem;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px 0 black;
+    padding: 5px;
+    z-index: 1001;
+    gap: 8px;
+}
+/* 
+.cart-card {
+    position: relative;
+    width: 250px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px 0 black;
+    padding: 5px;
+    z-index: 1001;
+} */
+
+.delete-icon {
+    width: 0.5rem;
+    height: 0.5rem;
+}
+
+.cart-des {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-des img {
+    border-radius: 5px;
+    width: 3rem;
+    height: 3rem;
+}
+
+.price-container {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.cart-des p {
+    margin: 0;
+}
+
+.price-container .left-gap {
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.price-container span.small-text{
+    font-size: 0.8rem;
+}
+
+.cart-container .checkout-btn {
+    width: 100%;
+    display: block;
+    background-color: rgb(255, 132, 0);
+    border: none;
+    padding: 6px;
+    border-radius: 8px;
+    margin: 4px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cart-des .delete-icon {
+    width: 0.8rem;
+    height: 0.8rem;
+    background: none;
+}
+
+.cart-des button {
+    background: none;
+}

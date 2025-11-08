@@ -1,0 +1,73 @@
+.nav-var {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.nav-var ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+header {
+    margin-bottom: 1.5rem;
+}
+
+.logo-img {
+    width: 5rem;
+    height: 1rem;
+}
+
+.left-side {
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+
+.right-side {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.small-icon {
+    width: 1.3rem;
+    height: 1.3rem;
+    position: relative;
+}
+
+.right-side div{
+    position: relative;
+}
+
+.quantity {
+    background-color: orange;
+    color: white;
+    border-radius: 50%;
+    padding: 0 3px 0 3px;
+    position: absolute;
+    right: 5px;
+    top: -35px;
+    z-index: 1;
+}
+
+.small-icon:hover {
+    cursor: pointer;
+}
+
+.left-side  a {
+    text-decoration: none;
+    color: black;
+}
+
+.left-side  a:hover{
+    text-decoration: underline; 
+    text-decoration-color: rgb(255, 115, 0);
+}

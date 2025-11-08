@@ -1,0 +1,27 @@
+.price-contain {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bold-text {
+
+}
+
+.discount-and-price {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.discount {
+    font-size: 1.2rem;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 0 5px 0 5px;
+}
+
+.line-through {
+    text-decoration: line-through;
+}

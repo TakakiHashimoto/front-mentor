@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.body-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.contents {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.thum-container {
+    display: flex;
+    gap: 10px;
+    margin: 0.5rem 0.5rem 0 0;
+}
+
+.image-section  {
+    width: 100%;
+}
+
+.right-pane {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+}
+
+.right-pane .cart-and-quantity {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
